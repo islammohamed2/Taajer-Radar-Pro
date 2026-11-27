@@ -1,14 +1,12 @@
 {
   "app_name": "Taajer Radar Pro Enterprise",
-  "latest_version": "2.2.0",
-  "release_date": "2026-11-25",
-  "download_url": "https://github.com/islammohamed2/Taajer-Radar-Pro/releases/latest/download/Setup_TaajerRadar_v2.2.exe",
+  "latest_version": "2.2.1",
+  "release_date": "2026-11-27",
+  "download_url": "https://github.com/islammohamed2/Taajer-Radar-Pro/releases/latest/download/Setup_TaajerRadar_v2.2.1.exe",
   "release_notes_url": "https://github.com/islammohamed2/Taajer-Radar-Pro/releases/latest",
   "changelog_ar": [
-    "النسخ الاحتياطي الكامل Export/Import لقاعدة البيانات والملفات",
-    "أداة إلغاء تنشيط ونقل الترخيص (Deactivate & Transfer Receipt)",
-    "إشعارات سطح المكتب الأصلية Windows 10/11 Toast",
-    "فحص التحديثات التلقائي عند التشغيل",
-    "مقارن شركات الشحن المصرية (Bosta / Mylerz / J&T / Aramex + Custom)"
+    "دعم كامل لسحب متاجر Magento 2 (عبر GraphQL + كروت المنتجات والأقسام) بجلب مئات المنتجات وأسعارها وصورها",
+    "تطوير السحب الشامل لباقي المنصات (OpenCart / PrestaShop / Salla / Zid / المتاجر المخصصة) عبر JSON-LD وتصفح الأقسام تلقائياً",
+    "منع سحب أسماء الأقسام أو صور البيكسلات بالخطأ بدلاً من المنتجات الحقيقية"
   ]
 }
